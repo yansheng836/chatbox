@@ -259,7 +259,7 @@
     "p-timeout": "^6.1.4",
     "pdfjs-dist": "^6.0.227",
     "photoswipe": "^5.4.4",
-    "postcss": "^8.5.21",
+    "postcss": "^8.5.33",
     "postcss-loader": "^7.3.3",
     "postcss-preset-mantine": "^1.17.0",
     "postcss-simple-vars": "^7.0.1",
